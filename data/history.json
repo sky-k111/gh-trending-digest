@@ -5526,5 +5526,92 @@
         "reason": "开源KVM软件，跨平台键鼠共享，实用工具"
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1474578991,
+        "full_name": "quartzdev666/windows-pdf-editor",
+        "html_url": "https://github.com/quartzdev666/windows-pdf-editor",
+        "stars": 1773,
+        "score": 4,
+        "reason": "开源 PDF 编辑器，合并拆分等基础功能实用"
+      },
+      {
+        "id": 1474601482,
+        "full_name": "Codelab781/windows-clipboard-sync-manager",
+        "html_url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+        "stars": 1725,
+        "score": 4,
+        "reason": "跨设备剪贴板同步管理器，功能完整实用"
+      },
+      {
+        "id": 1474586742,
+        "full_name": "hollow-445/windows-keyboard-manager",
+        "html_url": "https://github.com/hollow-445/windows-keyboard-manager",
+        "stars": 1665,
+        "score": 4,
+        "reason": "键盘重映射工具，支持层和 tap-hold，进阶用户有用"
+      },
+      {
+        "id": 1474611005,
+        "full_name": "nocta1554/windows-video-downloader-gui",
+        "html_url": "https://github.com/nocta1554/windows-video-downloader-gui",
+        "stars": 1323,
+        "score": 4,
+        "reason": "基于 yt-dlp 的 GUI 下载器，降低命令行门槛"
+      },
+      {
+        "id": 1474581999,
+        "full_name": "Loris-593/notebook-fan-control-windows",
+        "html_url": "https://github.com/Loris-593/notebook-fan-control-windows",
+        "stars": 1285,
+        "score": 4,
+        "reason": "笔记本风扇控制，解决特定硬件痛点"
+      },
+      {
+        "id": 1474580438,
+        "full_name": "Ash793318/windows-hardware-monitor",
+        "html_url": "https://github.com/Ash793318/windows-hardware-monitor",
+        "stars": 1150,
+        "score": 4,
+        "reason": "硬件监控工具，CPU/GPU/温度监控实用"
+      },
+      {
+        "id": 1474588528,
+        "full_name": "Red2076-arch/waifu2x-image-upscaler-windows",
+        "html_url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+        "stars": 1116,
+        "score": 4,
+        "reason": "AI 图片放大降噪，Vulkan 加速，实用性强"
+      },
+      {
+        "id": 1473475459,
+        "full_name": "sol1560/Captae",
+        "html_url": "https://github.com/sol1560/Captae",
+        "stars": 881,
+        "score": 4,
+        "reason": "本地媒体下载库，带浏览器扩展和 MCP 服务"
+      },
+      {
+        "id": 1473445698,
+        "full_name": "beautifulrem/tdl-next",
+        "html_url": "https://github.com/beautifulrem/tdl-next",
+        "stars": 776,
+        "score": 4,
+        "reason": "Telegram 下载上传工具，Rust 实现，CLI+TUI"
+      },
+      {
+        "id": 1474678664,
+        "full_name": "Root0ne/gguf-radar",
+        "html_url": "https://github.com/Root0ne/gguf-radar",
+        "stars": 308,
+        "score": 4,
+        "reason": "GGUF 模型安全检测，LLM 安全领域实用工具"
+      }
+    ]
   }
 ]
