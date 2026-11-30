@@ -5613,5 +5613,28 @@
         "reason": "GGUF 模型安全检测，LLM 安全领域实用工具"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "type": "daily",
+    "count": 2,
+    "repos": [
+      {
+        "id": 1475466497,
+        "full_name": "Nwflower/Reims-Go",
+        "html_url": "https://github.com/Nwflower/Reims-Go",
+        "stars": 733,
+        "score": 4,
+        "reason": "Windows 上 GPU 加速 macOS 虚拟机启动器，技术含量高且实用"
+      },
+      {
+        "id": 1474216799,
+        "full_name": "gokayfem/glsl-studies",
+        "html_url": "https://github.com/gokayfem/glsl-studies",
+        "stars": 708,
+        "score": 4,
+        "reason": "307 个 GLSL 程序化图形研究，对图形开发者有参考价值"
+      }
+    ]
   }
 ]
