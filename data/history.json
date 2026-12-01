@@ -5636,5 +5636,100 @@
         "reason": "307 个 GLSL 程序化图形研究，对图形开发者有参考价值"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "type": "daily",
+    "count": 11,
+    "repos": [
+      {
+        "id": 1476487897,
+        "full_name": "Delta-0126/unity-game-modding-framework",
+        "html_url": "https://github.com/Delta-0126/unity-game-modding-framework",
+        "stars": 1331,
+        "score": 4,
+        "reason": "Unity游戏mod加载框架，对mod开发者有实用价值"
+      },
+      {
+        "id": 1476523187,
+        "full_name": "elkar116/windows-gamepad-xinput-emulator",
+        "html_url": "https://github.com/elkar116/windows-gamepad-xinput-emulator",
+        "stars": 1329,
+        "score": 4,
+        "reason": "手柄映射到XInput的工具，实用性强"
+      },
+      {
+        "id": 1476534948,
+        "full_name": "wispbyte-28/mesh-network-vpn-windows",
+        "html_url": "https://github.com/wispbyte-28/mesh-network-vpn-windows",
+        "stars": 1327,
+        "score": 4,
+        "reason": "Mesh VPN工具，P2P组网有实际需求"
+      },
+      {
+        "id": 1476574465,
+        "full_name": "rowanbyte83/windows-volume-mixer",
+        "html_url": "https://github.com/rowanbyte83/windows-volume-mixer",
+        "stars": 1313,
+        "score": 4,
+        "reason": "Windows音量混音器，日常实用小工具"
+      },
+      {
+        "id": 1476459504,
+        "full_name": "jadepixel6865/unreal-engine-vr-mod",
+        "html_url": "https://github.com/jadepixel6865/unreal-engine-vr-mod",
+        "stars": 1312,
+        "score": 4,
+        "reason": "通用UE VR mod，对VR玩家有较高价值"
+      },
+      {
+        "id": 1476570807,
+        "full_name": "zephyr-85/windows-dlss-fsr-xess-manager",
+        "html_url": "https://github.com/zephyr-85/windows-dlss-fsr-xess-manager",
+        "stars": 1311,
+        "score": 4,
+        "reason": "DLSS/FSR/XeSS DLL管理器，游戏玩家实用"
+      },
+      {
+        "id": 1476530225,
+        "full_name": "rust923/windows-game-benchmark-frametime-analyzer",
+        "html_url": "https://github.com/rust923/windows-game-benchmark-frametime-analyzer",
+        "stars": 1310,
+        "score": 4,
+        "reason": "帧时间分析基准工具，性能测试有需求"
+      },
+      {
+        "id": 1476572099,
+        "full_name": "nova3168-design/windows-gpu-frame-performance-monitor",
+        "html_url": "https://github.com/nova3168-design/windows-gpu-frame-performance-monitor",
+        "stars": 1308,
+        "score": 4,
+        "reason": "GPU帧性能监控工具，开发者调优有用"
+      },
+      {
+        "id": 1476453779,
+        "full_name": "Wolf4377/directx-game-enhancer",
+        "html_url": "https://github.com/Wolf4377/directx-game-enhancer",
+        "stars": 1306,
+        "score": 4,
+        "reason": "DirectX游戏mod工具包，着色器替换有实用价值"
+      },
+      {
+        "id": 1476562967,
+        "full_name": "flux-3073/lua-code-formatter-windows",
+        "html_url": "https://github.com/flux-3073/lua-code-formatter-windows",
+        "stars": 1305,
+        "score": 4,
+        "reason": "Lua代码格式化工具，开发者日常可用"
+      },
+      {
+        "id": 1476494990,
+        "full_name": "nova70-svg/windows-game-mod-manager",
+        "html_url": "https://github.com/nova70-svg/windows-game-mod-manager",
+        "stars": 1302,
+        "score": 4,
+        "reason": "通用游戏mod管理器，Skyrim/Fallout用户实用"
+      }
+    ]
   }
 ]
