@@ -5731,5 +5731,28 @@
         "reason": "通用游戏mod管理器，Skyrim/Fallout用户实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "type": "daily",
+    "count": 2,
+    "repos": [
+      {
+        "id": 1477542128,
+        "full_name": "antfu/img-auto-parallax",
+        "html_url": "https://github.com/antfu/img-auto-parallax",
+        "stars": 747,
+        "score": 4,
+        "reason": "Antfu出品的图片视差WebComponent，轻量易用"
+      },
+      {
+        "id": 1476749632,
+        "full_name": "mocasus/unprompted",
+        "html_url": "https://github.com/mocasus/unprompted",
+        "stars": 526,
+        "score": 4,
+        "reason": "为AI编码代理提供设计规范与可访问性检查，思路实用"
+      }
+    ]
   }
 ]
