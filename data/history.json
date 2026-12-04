@@ -5754,5 +5754,44 @@
         "reason": "为AI编码代理提供设计规范与可访问性检查，思路实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "type": "daily",
+    "count": 4,
+    "repos": [
+      {
+        "id": 1481116531,
+        "full_name": "wrong-nebula/forma",
+        "html_url": "https://github.com/wrong-nebula/forma",
+        "stars": 5218,
+        "score": 4,
+        "reason": "纯Rust实现的轻量级3D建模引擎，面向AI代理，技术含量高"
+      },
+      {
+        "id": 1481344443,
+        "full_name": "TeacherPinpoint/LocalSend",
+        "html_url": "https://github.com/TeacherPinpoint/LocalSend",
+        "stars": 216,
+        "score": 4,
+        "reason": "开源AirDrop替代方案，跨平台局域网传输实用"
+      },
+      {
+        "id": 1479797392,
+        "full_name": "seeARMS/keystone",
+        "html_url": "https://github.com/seeARMS/keystone",
+        "stars": 213,
+        "score": 4,
+        "reason": "UniFi Protect的本地AI搜索扩展，homelab实用"
+      },
+      {
+        "id": 1479104908,
+        "full_name": "paoloanzn/ane-native",
+        "html_url": "https://github.com/paoloanzn/ane-native",
+        "stars": 212,
+        "score": 4,
+        "reason": "Apple神经引擎推理库，填补生态空白"
+      }
+    ]
   }
 ]
