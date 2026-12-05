@@ -5793,5 +5793,68 @@
         "reason": "Apple神经引擎推理库，填补生态空白"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "type": "daily",
+    "count": 7,
+    "repos": [
+      {
+        "id": 1481287807,
+        "full_name": "luka0x12/Lyra",
+        "html_url": "https://github.com/luka0x12/Lyra",
+        "stars": 1515,
+        "score": 4,
+        "reason": "单卡从零训练小Transformer的完整流程，对学习LLM训练很有参考价值"
+      },
+      {
+        "id": 1481107156,
+        "full_name": "VRonGitHub/RustCord",
+        "html_url": "https://github.com/VRonGitHub/RustCord",
+        "stars": 492,
+        "score": 4,
+        "reason": "Rust编写的轻量原生Discord客户端，性能导向有实际价值"
+      },
+      {
+        "id": 1481344454,
+        "full_name": "ObsidianPacker/Stirling-PDF",
+        "html_url": "https://github.com/ObsidianPacker/Stirling-PDF",
+        "stars": 213,
+        "score": 4,
+        "reason": "本地隐私优先的PDF工具箱，功能丰富实用"
+      },
+      {
+        "id": 1481344444,
+        "full_name": "PrivateInverter/ComfyUI",
+        "html_url": "https://github.com/PrivateInverter/ComfyUI",
+        "stars": 212,
+        "score": 4,
+        "reason": "ComfyUI节点式扩散模型GUI，AI图像工作流实用工具"
+      },
+      {
+        "id": 1481344460,
+        "full_name": "SwimmerLadle/TranslucentTB",
+        "html_url": "https://github.com/SwimmerLadle/TranslucentTB",
+        "stars": 212,
+        "score": 4,
+        "reason": "TranslucentTB任务栏透明工具，轻量实用的Windows美化"
+      },
+      {
+        "id": 1481344442,
+        "full_name": "Yottaflatrack/ExplorerPatcher",
+        "html_url": "https://github.com/Yottaflatrack/ExplorerPatcher",
+        "stars": 212,
+        "score": 4,
+        "reason": "ExplorerPatcher恢复Win10体验，Win11用户实用工具"
+      },
+      {
+        "id": 1481344467,
+        "full_name": "BarrierPupa58/Upscayl",
+        "html_url": "https://github.com/BarrierPupa58/Upscayl",
+        "stars": 212,
+        "score": 4,
+        "reason": "Upscayl本地AI图像放大，离线无水印实用"
+      }
+    ]
   }
 ]
