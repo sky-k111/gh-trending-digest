@@ -5856,5 +5856,36 @@
         "reason": "Upscayl本地AI图像放大，离线无水印实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "type": "daily",
+    "count": 3,
+    "repos": [
+      {
+        "id": 1483794163,
+        "full_name": "google-deepmind/formal-papers",
+        "html_url": "https://github.com/google-deepmind/formal-papers",
+        "stars": 458,
+        "score": 4,
+        "reason": "DeepMind Lean4形式化数学合集，学术价值高"
+      },
+      {
+        "id": 1484189647,
+        "full_name": "vercel-labs/tui",
+        "html_url": "https://github.com/vercel-labs/tui",
+        "stars": 400,
+        "score": 4,
+        "reason": "Vercel出品的TypeScript终端应用框架，实用"
+      },
+      {
+        "id": 1484458695,
+        "full_name": "BilibiliSponsorBlock/plugin",
+        "html_url": "https://github.com/BilibiliSponsorBlock/plugin",
+        "stars": 292,
+        "score": 4,
+        "reason": "B站空降助手插件，实用且活跃维护"
+      }
+    ]
   }
 ]
