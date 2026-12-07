@@ -5887,5 +5887,36 @@
         "reason": "B站空降助手插件，实用且活跃维护"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "type": "daily",
+    "count": 3,
+    "repos": [
+      {
+        "id": 1483664307,
+        "full_name": "okimesem1983/blender-ai-mcp-addon",
+        "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+        "stars": 1581,
+        "score": 4,
+        "reason": "Blender的AI/MCP插件，支持多模型对话与场景操作，对3D创作者有实用价值"
+      },
+      {
+        "id": 1482823965,
+        "full_name": "igorsyrbu/openboard",
+        "html_url": "https://github.com/igorsyrbu/openboard",
+        "stars": 315,
+        "score": 4,
+        "reason": "原生macOS项目管理工具，Swift实现，对Mac开发者有实用价值"
+      },
+      {
+        "id": 1484701049,
+        "full_name": "suyash-singh101/fast-dpdfnet",
+        "html_url": "https://github.com/suyash-singh101/fast-dpdfnet",
+        "stars": 280,
+        "score": 4,
+        "reason": "DPDFNet语音增强优化，CPU降低82%，有明确性能收益，实用"
+      }
+    ]
   }
 ]
