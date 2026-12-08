@@ -5918,5 +5918,60 @@
         "reason": "DPDFNet语音增强优化，CPU降低82%，有明确性能收益，实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "type": "daily",
+    "count": 6,
+    "repos": [
+      {
+        "id": 1486665636,
+        "full_name": "sai2fast/zword",
+        "html_url": "https://github.com/sai2fast/zword",
+        "stars": 800,
+        "score": 4,
+        "reason": "面向AI代理的逆向工程引擎，Rust实现，二进制反编译有实际价值。"
+      },
+      {
+        "id": 1485631459,
+        "full_name": "QwinkleTee/fastsh",
+        "html_url": "https://github.com/QwinkleTee/fastsh",
+        "stars": 475,
+        "score": 4,
+        "reason": "Rust单文件Windows命令运行器+MCP服务器，实用工具。"
+      },
+      {
+        "id": 1485453993,
+        "full_name": "Aditya1404Sal/wasmdroid",
+        "html_url": "https://github.com/Aditya1404Sal/wasmdroid",
+        "stars": 388,
+        "score": 4,
+        "reason": "浏览器内运行Android的WebAssembly项目，技术亮眼且可玩。"
+      },
+      {
+        "id": 1487081442,
+        "full_name": "LoreanXavier/WinCompositorGuard",
+        "html_url": "https://github.com/LoreanXavier/WinCompositorGuard",
+        "stars": 364,
+        "score": 4,
+        "reason": "Windows DWM稳定性守护进程，解决实际卡顿问题。"
+      },
+      {
+        "id": 1485088641,
+        "full_name": "agnogad/ohmyrust",
+        "html_url": "https://github.com/agnogad/ohmyrust",
+        "stars": 278,
+        "score": 4,
+        "reason": "Rust构建缓存与Clippy工具集，对Rust开发者实用。"
+      },
+      {
+        "id": 1484305484,
+        "full_name": "DrCintas/quantum-safe",
+        "html_url": "https://github.com/DrCintas/quantum-safe",
+        "stars": 259,
+        "score": 4,
+        "reason": "后量子密码迁移代理技能，解决真实安全需求。"
+      }
+    ]
   }
 ]
