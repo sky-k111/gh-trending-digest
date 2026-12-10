@@ -5988,5 +5988,36 @@
         "reason": "音频版three.js，JS写歌+WASM引擎，设计清晰实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "type": "daily",
+    "count": 3,
+    "repos": [
+      {
+        "id": 1489890511,
+        "full_name": "tiann/iDroid",
+        "html_url": "https://github.com/tiann/iDroid",
+        "stars": 3892,
+        "score": 4,
+        "reason": "在Android上运行iOS应用的虚拟机方案，技术价值高"
+      },
+      {
+        "id": 1489654190,
+        "full_name": "facebookresearch/universal-brain",
+        "html_url": "https://github.com/facebookresearch/universal-brain",
+        "stars": 961,
+        "score": 4,
+        "reason": "Meta多模态脑信号基础模型，研究价值高"
+      },
+      {
+        "id": 1489865387,
+        "full_name": "marselnenaj/tachyon",
+        "html_url": "https://github.com/marselnenaj/tachyon",
+        "stars": 316,
+        "score": 4,
+        "reason": "单二进制全球地理编码器，性能数据亮眼，实用"
+      }
+    ]
   }
 ]
