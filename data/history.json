@@ -6019,5 +6019,20 @@
         "reason": "单二进制全球地理编码器，性能数据亮眼，实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "type": "daily",
+    "count": 1,
+    "repos": [
+      {
+        "id": 1491626650,
+        "full_name": "anomalyco/tear",
+        "html_url": "https://github.com/anomalyco/tear",
+        "stars": 1355,
+        "score": 4,
+        "reason": "确定性模拟与模型测试库，测试工具方向有价值"
+      }
+    ]
   }
 ]
