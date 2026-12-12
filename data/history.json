@@ -6034,5 +6034,36 @@
         "reason": "确定性模拟与模型测试库，测试工具方向有价值"
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "type": "daily",
+    "count": 3,
+    "repos": [
+      {
+        "id": 1491559010,
+        "full_name": "51bodila/all-uncensored-ai",
+        "html_url": "https://github.com/51bodila/all-uncensored-ai",
+        "stars": 5531,
+        "score": 4,
+        "reason": "一键本地部署无审查LLM的实用CLI工具，自动化模型选择与Ollama配置"
+      },
+      {
+        "id": 1492178819,
+        "full_name": "ACE-Music/ACE-Music-V1-Flash",
+        "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+        "stars": 961,
+        "score": 4,
+        "reason": "本地文本生成整曲音乐，支持MLX/PyTorch/vLLM，技术含量高"
+      },
+      {
+        "id": 1489756385,
+        "full_name": "antfu/sketch-svg-match",
+        "html_url": "https://github.com/antfu/sketch-svg-match",
+        "stars": 355,
+        "score": 4,
+        "reason": "antfu出品的SVG图标手绘相似度匹配引擎，工具性强"
+      }
+    ]
   }
 ]
