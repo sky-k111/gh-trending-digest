@@ -6065,5 +6065,28 @@
         "reason": "antfu出品的SVG图标手绘相似度匹配引擎，工具性强"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "type": "daily",
+    "count": 2,
+    "repos": [
+      {
+        "id": 1493468849,
+        "full_name": "hejingzhouai/geminidock",
+        "html_url": "https://github.com/hejingzhouai/geminidock",
+        "stars": 646,
+        "score": 4,
+        "reason": "把 macOS Gemini 封装为 CLI/MCP 子代理，对 AI 编码工作流有实用价值"
+      },
+      {
+        "id": 1490907058,
+        "full_name": "Jonnyhlkw/muse-xkit",
+        "html_url": "https://github.com/Jonnyhlkw/muse-xkit",
+        "stars": 337,
+        "score": 4,
+        "reason": "免登录 X 数据读取工具，纯标准库实现，对 AI agent 有实用价值"
+      }
+    ]
   }
 ]
