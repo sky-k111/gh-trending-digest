@@ -6088,5 +6088,20 @@
         "reason": "免登录 X 数据读取工具，纯标准库实现，对 AI agent 有实用价值"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "type": "daily",
+    "count": 1,
+    "repos": [
+      {
+        "id": 1494823380,
+        "full_name": "sahenjp/RustXNG",
+        "html_url": "https://github.com/sahenjp/RustXNG",
+        "stars": 226,
+        "score": 4,
+        "reason": "自托管元搜索与AI grounding引擎，对Agent开发者有实际价值。"
+      }
+    ]
   }
 ]
