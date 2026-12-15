@@ -6103,5 +6103,28 @@
         "reason": "自托管元搜索与AI grounding引擎，对Agent开发者有实际价值。"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "type": "daily",
+    "count": 2,
+    "repos": [
+      {
+        "id": 1497050842,
+        "full_name": "walidboulanouar/freefall",
+        "html_url": "https://github.com/walidboulanouar/freefall",
+        "stars": 5264,
+        "score": 4,
+        "reason": "macOS 语音+屏幕代理，支持任意模型，实用性强但依赖 macOS 生态"
+      },
+      {
+        "id": 1495597443,
+        "full_name": "bharinosha/portfolio-analysis",
+        "html_url": "https://github.com/bharinosha/portfolio-analysis",
+        "stars": 483,
+        "score": 4,
+        "reason": "美股组合分析工具，指标齐全、CLI 可用，金融开发者实用"
+      }
+    ]
   }
 ]
