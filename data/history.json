@@ -6126,5 +6126,52 @@
         "reason": "美股组合分析工具，指标齐全、CLI 可用，金融开发者实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1496974666,
+        "full_name": "saadkamal/opensky",
+        "html_url": "https://github.com/saadkamal/opensky",
+        "stars": 1612,
+        "score": 4,
+        "reason": "开源桌面语音/文本控制代理，支持多模型和离线运行，实用性强"
+      },
+      {
+        "id": 1497409915,
+        "full_name": "icodehq/icode-dive",
+        "html_url": "https://github.com/icodehq/icode-dive",
+        "stars": 466,
+        "score": 4,
+        "reason": "语音优先的本地computer-use工具，支持多种AI编程CLI，实用"
+      },
+      {
+        "id": 1497116370,
+        "full_name": "EschatiaLabs/localdive",
+        "html_url": "https://github.com/EschatiaLabs/localdive",
+        "stars": 252,
+        "score": 4,
+        "reason": "全本地音频computer-use工具，跨平台开源，实用"
+      },
+      {
+        "id": 1497571407,
+        "full_name": "lymvista/DeskDive",
+        "html_url": "https://github.com/lymvista/DeskDive",
+        "stars": 234,
+        "score": 4,
+        "reason": "Rust实现的轻量computer-use工具，低延迟支持多模型，实用"
+      },
+      {
+        "id": 1497111715,
+        "full_name": "current/matter",
+        "html_url": "https://github.com/current/matter",
+        "stars": 217,
+        "score": 4,
+        "reason": "远程控制Claude Code/Codex的工具，对AI编程用户有价值"
+      }
+    ]
   }
 ]
