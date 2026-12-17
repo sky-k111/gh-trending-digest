@@ -6173,5 +6173,52 @@
         "reason": "远程控制Claude Code/Codex的工具，对AI编程用户有价值"
       }
     ]
+  },
+  {
+    "date": "2026-12-17",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1498030094,
+        "full_name": "azakhary/humanoit",
+        "html_url": "https://github.com/azakhary/humanoit",
+        "stars": 988,
+        "score": 4,
+        "reason": "开源3D角色编辑器，支持身体面部雕刻、毛发和服装设计，功能完整"
+      },
+      {
+        "id": 1499238862,
+        "full_name": "TiElixir/blender-anything",
+        "html_url": "https://github.com/TiElixir/blender-anything",
+        "stars": 331,
+        "score": 4,
+        "reason": "手机拍摄转Blender 3D重建的agent skill，实用且有创新"
+      },
+      {
+        "id": 1495797867,
+        "full_name": "Linus-Ma/CryptoPerpML",
+        "html_url": "https://github.com/Linus-Ma/CryptoPerpML",
+        "stars": 249,
+        "score": 4,
+        "reason": "加密货币永续合约深度学习交易系统，含回测和风控，实用性强"
+      },
+      {
+        "id": 1497710712,
+        "full_name": "CharlieDreemur/Anyone3D",
+        "html_url": "https://github.com/CharlieDreemur/Anyone3D",
+        "stars": 242,
+        "score": 4,
+        "reason": "人像转可编辑3D头部Blender agent skill，实用且有技术含量"
+      },
+      {
+        "id": 1498974460,
+        "full_name": "huizhi-ai/AI-IAM",
+        "html_url": "https://github.com/huizhi-ai/AI-IAM",
+        "stars": 234,
+        "score": 4,
+        "reason": "企业级AI Agent身份与网关治理方案，含OIDC/JWT和MCP网关，实用"
+      }
+    ]
   }
 ]
