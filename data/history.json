@@ -6220,5 +6220,52 @@
         "reason": "企业级AI Agent身份与网关治理方案，含OIDC/JWT和MCP网关，实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1499845223,
+        "full_name": "xzx34/PaperDraw",
+        "html_url": "https://github.com/xzx34/PaperDraw",
+        "stars": 690,
+        "score": 4,
+        "reason": "面向论文图表绘制的 agent 工具，科研场景实用"
+      },
+      {
+        "id": 1498843022,
+        "full_name": "voyager-so/physika",
+        "html_url": "https://github.com/voyager-so/physika",
+        "stars": 363,
+        "score": 4,
+        "reason": "面向 AI agent 的物理引擎，Blender 集成有实际价值"
+      },
+      {
+        "id": 1500173203,
+        "full_name": "challmy/Sharkode",
+        "html_url": "https://github.com/challmy/Sharkode",
+        "stars": 342,
+        "score": 4,
+        "reason": "手机远程控制桌面 AI 编码会话，开发者实用工具"
+      },
+      {
+        "id": 1497285959,
+        "full_name": "Valen-Team/open-skydive",
+        "html_url": "https://github.com/Valen-Team/open-skydive",
+        "stars": 323,
+        "score": 4,
+        "reason": "开源跨平台桌面语音/文本操控 agent，实用性强"
+      },
+      {
+        "id": 1499712222,
+        "full_name": "wesbos/freshbos",
+        "html_url": "https://github.com/wesbos/freshbos",
+        "stars": 303,
+        "score": 4,
+        "reason": "自托管发票与记账软件，FreshBooks 替代方案实用"
+      }
+    ]
   }
 ]
