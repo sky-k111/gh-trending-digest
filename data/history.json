@@ -6267,5 +6267,60 @@
         "reason": "自托管发票与记账软件，FreshBooks 替代方案实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "type": "daily",
+    "count": 6,
+    "repos": [
+      {
+        "id": 1500835946,
+        "full_name": "anthropics/rattle",
+        "html_url": "https://github.com/anthropics/rattle",
+        "stars": 11799,
+        "score": 4,
+        "reason": "Anthropic 官方 Rust 项目，无描述但来源可信，值得关注"
+      },
+      {
+        "id": 1500399727,
+        "full_name": "jonathanmuller/NoModem",
+        "html_url": "https://github.com/jonathanmuller/NoModem",
+        "stars": 2899,
+        "score": 4,
+        "reason": "在 ESP32-S3 上实现软件定义 LTE，技术含量高且开源实用"
+      },
+      {
+        "id": 1500150563,
+        "full_name": "web-casa/divemakeup",
+        "html_url": "https://github.com/web-casa/divemakeup",
+        "stars": 820,
+        "score": 4,
+        "reason": "开源 Go 桌面语音代理，支持 BYOK 和多模型，架构清晰"
+      },
+      {
+        "id": 1500215143,
+        "full_name": "jd-opensource/AnyDive",
+        "html_url": "https://github.com/jd-opensource/AnyDive",
+        "stars": 641,
+        "score": 4,
+        "reason": "京东开源的多设备语音控制 Agent 框架，工程完整"
+      },
+      {
+        "id": 1499814479,
+        "full_name": "facebookincubator/origami-oss",
+        "html_url": "https://github.com/facebookincubator/origami-oss",
+        "stars": 556,
+        "score": 4,
+        "reason": "Meta 官方开源的设计原型工具 Origami Studio，成熟实用"
+      },
+      {
+        "id": 1499065266,
+        "full_name": "DanielOu1208/stardive",
+        "html_url": "https://github.com/DanielOu1208/stardive",
+        "stars": 447,
+        "score": 4,
+        "reason": "iPhone 端实时语音操作 Agent，端侧运行有实用潜力"
+      }
+    ]
   }
 ]
