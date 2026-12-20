@@ -6322,5 +6322,44 @@
         "reason": "iPhone 端实时语音操作 Agent，端侧运行有实用潜力"
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "type": "daily",
+    "count": 4,
+    "repos": [
+      {
+        "id": 1502548912,
+        "full_name": "Bndrwe/bob",
+        "html_url": "https://github.com/Bndrwe/bob",
+        "stars": 1532,
+        "score": 4,
+        "reason": "单文件无依赖的3D建模与路径追踪工具，面向AI agent，设计独特实用"
+      },
+      {
+        "id": 1503565304,
+        "full_name": "RitOnchain/opentick",
+        "html_url": "https://github.com/RitOnchain/opentick",
+        "stars": 291,
+        "score": 4,
+        "reason": "单二进制自托管TradingView替代品，轻量无依赖，有实用价值"
+      },
+      {
+        "id": 1502314263,
+        "full_name": "nekt0/free-trading-apis",
+        "html_url": "https://github.com/nekt0/free-trading-apis",
+        "stars": 247,
+        "score": 4,
+        "reason": "聚合42个免费交易API并支持回测与MCP导出，对量化开发者有用"
+      },
+      {
+        "id": 1501868908,
+        "full_name": "V3sr/chonk.cpp",
+        "html_url": "https://github.com/V3sr/chonk.cpp",
+        "stars": 243,
+        "score": 4,
+        "reason": "llama.cpp的CUDA扩展，优化MoE专家缓存与PCIe重叠，技术实用"
+      }
+    ]
   }
 ]
