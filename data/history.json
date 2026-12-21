@@ -6361,5 +6361,36 @@
         "reason": "llama.cpp的CUDA扩展，优化MoE专家缓存与PCIe重叠，技术实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "type": "daily",
+    "count": 3,
+    "repos": [
+      {
+        "id": 1503467925,
+        "full_name": "3merillon/mote",
+        "html_url": "https://github.com/3merillon/mote",
+        "stars": 296,
+        "score": 4,
+        "reason": "WebGPU高斯泼溅地形渲染，技术新颖且有实际演示价值"
+      },
+      {
+        "id": 1502000283,
+        "full_name": "QazSmartVision-AI/FaceSDK-Windows-Linux",
+        "html_url": "https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux",
+        "stars": 293,
+        "score": 4,
+        "reason": "NIST排名靠前的人脸识别SDK，多语言示例完整，商业可用"
+      },
+      {
+        "id": 1502305272,
+        "full_name": "QazSmartVision-AI/ALPR-SDK-Android-iOS",
+        "html_url": "https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS",
+        "stars": 293,
+        "score": 4,
+        "reason": "车牌识别SDK覆盖多移动平台，集成度高，实用性强"
+      }
+    ]
   }
 ]
