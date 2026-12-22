@@ -6392,5 +6392,44 @@
         "reason": "车牌识别SDK覆盖多移动平台，集成度高，实用性强"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "type": "daily",
+    "count": 4,
+    "repos": [
+      {
+        "id": 1504593201,
+        "full_name": "qybaihe/skyphone",
+        "html_url": "https://github.com/qybaihe/skyphone",
+        "stars": 528,
+        "score": 4,
+        "reason": "Rust CLI 将安卓屏幕接入 AI 实时操控，思路新颖实用"
+      },
+      {
+        "id": 1502932759,
+        "full_name": "tt-a1i/html-canvas",
+        "html_url": "https://github.com/tt-a1i/html-canvas",
+        "stars": 255,
+        "score": 4,
+        "reason": "本地 HTML 原型对比与反馈工具，对前端/AI 编码流程实用"
+      },
+      {
+        "id": 1504098501,
+        "full_name": "zhu-j-faceonlive/Chotu-TTS",
+        "html_url": "https://github.com/zhu-j-faceonlive/Chotu-TTS",
+        "stars": 226,
+        "score": 4,
+        "reason": "1MB 流式 TTS，离线高速，适合语音 Agent 与边缘设备"
+      },
+      {
+        "id": 1502715236,
+        "full_name": "GloriousEggroll/openbnet",
+        "html_url": "https://github.com/GloriousEggroll/openbnet",
+        "stars": 216,
+        "score": 4,
+        "reason": "Linux 开源 Battle.net 客户端，填补生态空白"
+      }
+    ]
   }
 ]
