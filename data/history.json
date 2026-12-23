@@ -6431,5 +6431,28 @@
         "reason": "Linux 开源 Battle.net 客户端，填补生态空白"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "type": "daily",
+    "count": 2,
+    "repos": [
+      {
+        "id": 1505624592,
+        "full_name": "ktiays/UiUi",
+        "html_url": "https://github.com/ktiays/UiUi",
+        "stars": 403,
+        "score": 4,
+        "reason": "跨平台C++20 UI框架，功能完整值得关注"
+      },
+      {
+        "id": 1504974345,
+        "full_name": "yaojingang/AIChat",
+        "html_url": "https://github.com/yaojingang/AIChat",
+        "stars": 249,
+        "score": 4,
+        "reason": "企业级AI客服系统，功能完整含RAG和热发布"
+      }
+    ]
   }
 ]
