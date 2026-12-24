@@ -6454,5 +6454,28 @@
         "reason": "企业级AI客服系统，功能完整含RAG和热发布"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "type": "daily",
+    "count": 2,
+    "repos": [
+      {
+        "id": 1507858237,
+        "full_name": "erfanzar/inferrax",
+        "html_url": "https://github.com/erfanzar/inferrax",
+        "stars": 462,
+        "score": 4,
+        "reason": "Apple Silicon上的Rust+Metal推理引擎，技术含量高"
+      },
+      {
+        "id": 1508306439,
+        "full_name": "imetn/homelab-os",
+        "html_url": "https://github.com/imetn/homelab-os",
+        "stars": 235,
+        "score": 4,
+        "reason": "OpenWrt自托管控制台，homelab实用"
+      }
+    ]
   }
 ]
