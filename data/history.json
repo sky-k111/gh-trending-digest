@@ -6477,5 +6477,52 @@
         "reason": "OpenWrt自托管控制台，homelab实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1510069953,
+        "full_name": "yetone/alma",
+        "html_url": "https://github.com/yetone/alma",
+        "stars": 2739,
+        "score": 4,
+        "reason": "跨平台 AI agent 运行框架与 GUI 客户端，Go 实现，实用性强"
+      },
+      {
+        "id": 1506359328,
+        "full_name": "khang99kl/ai-pentest",
+        "html_url": "https://github.com/khang99kl/ai-pentest",
+        "stars": 1173,
+        "score": 4,
+        "reason": "面向授权资产的 Web 安全评估工具包，功能完整、报告格式丰富"
+      },
+      {
+        "id": 1507245078,
+        "full_name": "taylorotwell/tables",
+        "html_url": "https://github.com/taylorotwell/tables",
+        "stars": 375,
+        "score": 4,
+        "reason": "原生极简 macOS 表格应用，Rust 实现，设计精良"
+      },
+      {
+        "id": 1507798467,
+        "full_name": "OnlyTerp/TerpPilot",
+        "html_url": "https://github.com/OnlyTerp/TerpPilot",
+        "stars": 338,
+        "score": 4,
+        "reason": "开源语音助手操控 Windows 应用，computer-use 方向实用"
+      },
+      {
+        "id": 1508819580,
+        "full_name": "missuo/MitmCat",
+        "html_url": "https://github.com/missuo/MitmCat",
+        "stars": 324,
+        "score": 4,
+        "reason": "极简 iOS MITM 代理应用，嵌入 Go 实现，网络调试实用"
+      }
+    ]
   }
 ]
