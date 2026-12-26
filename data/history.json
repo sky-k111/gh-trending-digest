@@ -6524,5 +6524,28 @@
         "reason": "极简 iOS MITM 代理应用，嵌入 Go 实现，网络调试实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "type": "daily",
+    "count": 2,
+    "repos": [
+      {
+        "id": 1510691550,
+        "full_name": "fursonek/smooth",
+        "html_url": "https://github.com/fursonek/smooth",
+        "stars": 3592,
+        "score": 4,
+        "reason": "Rust 编写的 Windows 11 启动栏与窗口切换器，功能明确，实用性强"
+      },
+      {
+        "id": 1510687439,
+        "full_name": "Abomination81/magic-scraper",
+        "html_url": "https://github.com/Abomination81/magic-scraper",
+        "stars": 557,
+        "score": 4,
+        "reason": "本地 Python 爬虫工具，支持 JSON/CSV 导出与 MCP，实用"
+      }
+    ]
   }
 ]
