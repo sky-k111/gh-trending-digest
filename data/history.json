@@ -6547,5 +6547,36 @@
         "reason": "本地 Python 爬虫工具，支持 JSON/CSV 导出与 MCP，实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "type": "daily",
+    "count": 3,
+    "repos": [
+      {
+        "id": 1509446859,
+        "full_name": "adaptyteam/paywall-expert",
+        "html_url": "https://github.com/adaptyteam/paywall-expert",
+        "stars": 1221,
+        "score": 4,
+        "reason": "Claude Code付费墙决策技能，对订阅制产品开发者有实际参考价值"
+      },
+      {
+        "id": 1511970976,
+        "full_name": "everettjf/PocketNT",
+        "html_url": "https://github.com/everettjf/PocketNT",
+        "stars": 741,
+        "score": 4,
+        "reason": "在Android上原生运行Windows ARM64程序的用户态NT内核，技术含量高"
+      },
+      {
+        "id": 1510625986,
+        "full_name": "Het-Bhavsar/loop0",
+        "html_url": "https://github.com/Het-Bhavsar/loop0",
+        "stars": 450,
+        "score": 4,
+        "reason": "开源无屏手环硬件+固件+SDK，对嵌入式/健康数据开发者有实际价值"
+      }
+    ]
   }
 ]
