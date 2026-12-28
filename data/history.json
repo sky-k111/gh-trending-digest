@@ -6578,5 +6578,68 @@
         "reason": "开源无屏手环硬件+固件+SDK，对嵌入式/健康数据开发者有实际价值"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "type": "daily",
+    "count": 7,
+    "repos": [
+      {
+        "id": 1513749387,
+        "full_name": "DoneitP1/DepBisect",
+        "html_url": "https://github.com/DoneitP1/DepBisect",
+        "stars": 254,
+        "score": 5,
+        "reason": "依赖更新二分定位测试失败，调试利器，非常实用"
+      },
+      {
+        "id": 1511877451,
+        "full_name": "context-dot-dev/blood-browser",
+        "html_url": "https://github.com/context-dot-dev/blood-browser",
+        "stars": 3588,
+        "score": 4,
+        "reason": "单文件无头浏览器，集成截图与自动化协议，实用性强"
+      },
+      {
+        "id": 1511896409,
+        "full_name": "Keven-Crick/esp32-space-observatory",
+        "html_url": "https://github.com/Keven-Crick/esp32-space-observatory",
+        "stars": 375,
+        "score": 4,
+        "reason": "ESP32接收卫星信号固件，硬件极客实用项目"
+      },
+      {
+        "id": 1511521243,
+        "full_name": "AliSharjeell/BUADive",
+        "html_url": "https://github.com/AliSharjeell/BUADive",
+        "stars": 336,
+        "score": 4,
+        "reason": "Rust编写的Windows桌面代理，支持语音打断，实用"
+      },
+      {
+        "id": 1511623302,
+        "full_name": "madewithcue/cuedesign",
+        "html_url": "https://github.com/madewithcue/cuedesign",
+        "stars": 300,
+        "score": 4,
+        "reason": "免费React组件库，可复制粘贴，前端实用"
+      },
+      {
+        "id": 1511365637,
+        "full_name": "rammcodes/rust-studio",
+        "html_url": "https://github.com/rammcodes/rust-studio",
+        "stars": 296,
+        "score": 4,
+        "reason": "Rust屏幕录制工具，Screen Studio替代品，有价值"
+      },
+      {
+        "id": 1511175893,
+        "full_name": "parthkhxndelwal/whats-rs",
+        "html_url": "https://github.com/parthkhxndelwal/whats-rs",
+        "stars": 286,
+        "score": 4,
+        "reason": "Rust编写的WhatsApp桌面客户端，本地存储实用"
+      }
+    ]
   }
 ]
