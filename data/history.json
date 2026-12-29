@@ -6641,5 +6641,92 @@
         "reason": "Rust编写的WhatsApp桌面客户端，本地存储实用"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "type": "daily",
+    "count": 10,
+    "repos": [
+      {
+        "id": 1512882431,
+        "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+        "html_url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+        "stars": 2997,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1515372708,
+        "full_name": "Lavenderbytreat/Lossless-Scaling-Desktop",
+        "html_url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+        "stars": 1043,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1514605974,
+        "full_name": "zhinea/tinydroid",
+        "html_url": "https://github.com/zhinea/tinydroid",
+        "stars": 1012,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1512082345,
+        "full_name": "andrewtdiz/anime-pilot",
+        "html_url": "https://github.com/andrewtdiz/anime-pilot",
+        "stars": 961,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1511976974,
+        "full_name": "ashhart/HKV",
+        "html_url": "https://github.com/ashhart/HKV",
+        "stars": 786,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1512077678,
+        "full_name": "Ping-2o/lara-f2",
+        "html_url": "https://github.com/Ping-2o/lara-f2",
+        "stars": 740,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1514255713,
+        "full_name": "EddizEge/nobody",
+        "html_url": "https://github.com/EddizEge/nobody",
+        "stars": 713,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1514814516,
+        "full_name": "NarYuki/Droidmony",
+        "html_url": "https://github.com/NarYuki/Droidmony",
+        "stars": 662,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1514758103,
+        "full_name": "farrashaykar/not-just-x",
+        "html_url": "https://github.com/farrashaykar/not-just-x",
+        "stars": 640,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      },
+      {
+        "id": 1512954220,
+        "full_name": "saieno/FF6-HD2D",
+        "html_url": "https://github.com/saieno/FF6-HD2D",
+        "stars": 636,
+        "score": 0,
+        "reason": "Star排名自动入选（AI未评分）"
+      }
+    ]
   }
 ]
