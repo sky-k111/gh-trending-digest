@@ -6799,5 +6799,44 @@
         "reason": "Claude Code开源GUI编辑器，多代理并行，对AI编码用户有价值"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "type": "daily",
+    "count": 4,
+    "repos": [
+      {
+        "id": 1518415022,
+        "full_name": "DeadInternetStudios/wet-pixels",
+        "html_url": "https://github.com/DeadInternetStudios/wet-pixels",
+        "stars": 2797,
+        "score": 4,
+        "reason": "像素艺术工具包，支持动态光照和天气，对游戏开发者有实用价值"
+      },
+      {
+        "id": 1517932807,
+        "full_name": "AffPapa/Kaban",
+        "html_url": "https://github.com/AffPapa/Kaban",
+        "stars": 899,
+        "score": 4,
+        "reason": "Mac WebKit浏览器，每窗口独立配置文件和代理，功能完整"
+      },
+      {
+        "id": 1514621812,
+        "full_name": "thumanggors/cancut",
+        "html_url": "https://github.com/thumanggors/cancut",
+        "stars": 513,
+        "score": 4,
+        "reason": "Rust开源视频编辑器，支持Windows和Android，无水印"
+      },
+      {
+        "id": 1516759185,
+        "full_name": "anomalyco/bleed",
+        "html_url": "https://github.com/anomalyco/bleed",
+        "stars": 466,
+        "score": 4,
+        "reason": "浏览器设计工具，支持布局、照片编辑、着色器和代码，本地优先"
+      }
+    ]
   }
 ]
