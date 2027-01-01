@@ -6838,5 +6838,60 @@
         "reason": "浏览器设计工具，支持布局、照片编辑、着色器和代码，本地优先"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "type": "daily",
+    "count": 6,
+    "repos": [
+      {
+        "id": 1516403733,
+        "full_name": "andrew-babo/gflow4ai",
+        "html_url": "https://github.com/andrew-babo/gflow4ai",
+        "stars": 2164,
+        "score": 4,
+        "reason": "开源Windows工作室，让AI Agent调用Google Flow生成图像视频，集成MCP/REST，实用性强"
+      },
+      {
+        "id": 1517313547,
+        "full_name": "ai-forever/Kandinsky3D",
+        "html_url": "https://github.com/ai-forever/Kandinsky3D",
+        "stars": 451,
+        "score": 4,
+        "reason": "ai-forever出品的图生3D带PBR材质，技术含量高，3D开发者有价值"
+      },
+      {
+        "id": 1518261808,
+        "full_name": "Accio-org/SkyCUA",
+        "html_url": "https://github.com/Accio-org/SkyCUA",
+        "stars": 347,
+        "score": 4,
+        "reason": "实时computer use框架，Python实现，Agent开发者有参考价值"
+      },
+      {
+        "id": 1518993762,
+        "full_name": "KinGao294/voicedive",
+        "html_url": "https://github.com/KinGao294/voicedive",
+        "stars": 347,
+        "score": 4,
+        "reason": "开源macOS语音控制AI Agent，纯Swift轻量，实用性强"
+      },
+      {
+        "id": 1517050653,
+        "full_name": "sunmodza/picgrep",
+        "html_url": "https://github.com/sunmodza/picgrep",
+        "stars": 334,
+        "score": 4,
+        "reason": "Rust本地图像grep，支持OCR/CLIP，终端与Agent场景实用"
+      },
+      {
+        "id": 1516957832,
+        "full_name": "matt-quant-heads-io/spool",
+        "html_url": "https://github.com/matt-quant-heads-io/spool",
+        "stars": 323,
+        "score": 4,
+        "reason": "Rust中间件运行AI agent swarm，YAML切换协议，架构有价值"
+      }
+    ]
   }
 ]
