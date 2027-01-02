@@ -6893,5 +6893,52 @@
         "reason": "Rust中间件运行AI agent swarm，YAML切换协议，架构有价值"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "type": "daily",
+    "count": 5,
+    "repos": [
+      {
+        "id": 1519095028,
+        "full_name": "harshabuddala/bloodytube",
+        "html_url": "https://github.com/harshabuddala/bloodytube",
+        "stars": 673,
+        "score": 4,
+        "reason": "跨平台 YouTube 客户端，功能明确且实用"
+      },
+      {
+        "id": 1519318164,
+        "full_name": "chayanforyou/OpenScanner",
+        "html_url": "https://github.com/chayanforyou/OpenScanner",
+        "stars": 670,
+        "score": 4,
+        "reason": "开源离线文档扫描器，替代付费应用，实用性强"
+      },
+      {
+        "id": 1519139744,
+        "full_name": "di404/lvdou-tts",
+        "html_url": "https://github.com/di404/lvdou-tts",
+        "stars": 579,
+        "score": 4,
+        "reason": "89KB 离线中文 TTS，浏览器运行，轻量实用"
+      },
+      {
+        "id": 1518844339,
+        "full_name": "ogentoai/bloodstat",
+        "html_url": "https://github.com/ogentoai/bloodstat",
+        "stars": 456,
+        "score": 4,
+        "reason": "轻量 PostHog 替代品，兼容 SDK，实用分析工具"
+      },
+      {
+        "id": 1518153736,
+        "full_name": "enzoreael/freeside",
+        "html_url": "https://github.com/enzoreael/freeside",
+        "stars": 385,
+        "score": 4,
+        "reason": "iOS 设备端 IPA 签名安装工具，侧载场景实用"
+      }
+    ]
   }
 ]
